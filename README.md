@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <a href="#️-descargas"><b>⬇️ Descargar la versión 1.26.1210.1651</b></a> ·
+  <a href="#️-descargas"><b>⬇️ Descargar la versión 1.26.1210.2058</b></a> ·
   <a href="https://foro.pcfsite.com/t/724"><b>💬 Hilo oficial</b></a> ·
   <a href="https://pcfsite.com"><b>🌐 pcfsite.com</b></a>
 </p>
@@ -70,14 +70,14 @@ Cada edición enseña exactamente lo que su juego permite editar: mismo programa
 
 ## ⬇️ Descargas
 
-Última versión: **1.26.1210.1651** · [notas y versiones anteriores](../../releases)
+Última versión: **1.26.1210.2058** · [notas y versiones anteriores](../../releases)
 
 | Sistema | Descarga | |
 |---|---|---|
-| 🪟 Windows 10/11 (64 bits) | **[Houdini-1.26.1210.1651-windows-x64.exe](https://github.com/nuvolacat/Houdini-Desktop/releases/download/v1.26.1210.1651/Houdini-1.26.1210.1651-windows-x64.exe)** | Instalador firmado · 60 MB |
-| 🍎 Mac con procesador Apple (M1…M4) | **[Houdini-1.26.1210.1651-mac-arm64.dmg](https://github.com/nuvolacat/Houdini-Desktop/releases/download/v1.26.1210.1651/Houdini-1.26.1210.1651-mac-arm64.dmg)** | Firmado y notarizado por Apple · 93 MB |
-| 🍏 Mac con procesador Intel | **[Houdini-1.26.1210.1651-mac-x86_64.dmg](https://github.com/nuvolacat/Houdini-Desktop/releases/download/v1.26.1210.1651/Houdini-1.26.1210.1651-mac-x86_64.dmg)** | Firmado y notarizado por Apple · 102 MB |
-| 🐧 Linux (64 bits) | **[Houdini-1.26.1210.1651-linux-x86_64.AppImage](https://github.com/nuvolacat/Houdini-Desktop/releases/download/v1.26.1210.1651/Houdini-1.26.1210.1651-linux-x86_64.AppImage)** | AppImage: un solo fichero, sin instalar · 108 MB |
+| 🪟 Windows 10/11 (64 bits) | **[Houdini-1.26.1210.2058-windows-x64.exe](https://github.com/nuvolacat/Houdini-Desktop/releases/download/v1.26.1210.2058/Houdini-1.26.1210.2058-windows-x64.exe)** | Instalador firmado · 60 MB |
+| 🍎 Mac con procesador Apple (M1…M4) | **[Houdini-1.26.1210.2058-mac-arm64.dmg](https://github.com/nuvolacat/Houdini-Desktop/releases/download/v1.26.1210.2058/Houdini-1.26.1210.2058-mac-arm64.dmg)** | Firmado y notarizado por Apple · 93 MB |
+| 🍏 Mac con procesador Intel | **[Houdini-1.26.1210.2058-mac-x86_64.dmg](https://github.com/nuvolacat/Houdini-Desktop/releases/download/v1.26.1210.2058/Houdini-1.26.1210.2058-mac-x86_64.dmg)** | Firmado y notarizado por Apple · 103 MB |
+| 🐧 Linux (64 bits) | **[Houdini-1.26.1210.2058-linux-x86_64.AppImage](https://github.com/nuvolacat/Houdini-Desktop/releases/download/v1.26.1210.2058/Houdini-1.26.1210.2058-linux-x86_64.AppImage)** | AppImage: un solo fichero, sin instalar · 108 MB |
 
 ¿No sabes qué Mac tienes? Menú  → **Acerca de este Mac**: si pone «Chip Apple M…», el de procesador Apple; si pone «Procesador Intel», el de Intel.
 
@@ -94,6 +94,15 @@ Houdini mira de vez en cuando si hay versión nueva y **te pregunta** antes de a
 ## 📀 Lo que necesitas
 
 **Tu juego original.** Houdini no trae los juegos: los lee de la carpeta donde los tienes instalados o de la **ISO** del CD (PCF 7, 2000 y 2001, desde la carpeta instalada). Antes de usarlos comprueba que sean la edición correcta y que estén completos, así no acabas editando el juego equivocado.
+
+## 📦 Tus mods del editor web
+
+El editor web se cierra el **1 de enero de 2027**. Tus mods de la web los puedes traer a Houdini, enteros y tal como los tenías:
+
+1. En el editor web, entra en **Mis mods** y pulsa el botón **💻** del mod. Se descarga un fichero `.houdini`.
+2. En Houdini, ve a **Archivo → Mis mods → Importar mod…** y elige ese fichero.
+
+El mod se abre al momento para seguir editándolo. Solo necesitas tener configurado en **Archivo → Juegos** el juego del mod.
 
 ## 💬 Ayuda y novedades
 
