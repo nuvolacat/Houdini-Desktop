@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><b>⬇️ Descargar la última versión</b></a> ·
+  <a href="#️-descargas"><b>⬇️ Descargar la versión 1.26.1210.1651</b></a> ·
   <a href="https://foro.pcfsite.com/t/724"><b>💬 Hilo oficial</b></a> ·
   <a href="https://pcfsite.com"><b>🌐 pcfsite.com</b></a>
 </p>
@@ -70,14 +70,16 @@ Cada edición enseña exactamente lo que su juego permite editar: mismo programa
 
 ## ⬇️ Descargas
 
-En **[Releases](../../releases/latest)** está siempre la última versión:
+Última versión: **1.26.1210.1651** · [notas y versiones anteriores](../../releases)
 
-| Sistema | Fichero | |
+| Sistema | Descarga | |
 |---|---|---|
-| 🪟 Windows 10/11 (64 bits) | `Houdini-…-windows-x64.exe` | Instalador firmado |
-| 🍎 Mac con procesador Apple (M1…M4) | `Houdini-…-mac-arm64.dmg` | Firmado y notarizado por Apple |
-| 🍏 Mac con procesador Intel | `Houdini-…-mac-x86_64.dmg` | Firmado y notarizado por Apple |
-| 🐧 Linux (64 bits) | `Houdini-…-linux-x86_64.AppImage` | Un solo fichero, sin instalar |
+| 🪟 Windows 10/11 (64 bits) | **[Houdini-1.26.1210.1651-windows-x64.exe](https://github.com/nuvolacat/Houdini-Desktop/releases/download/v1.26.1210.1651/Houdini-1.26.1210.1651-windows-x64.exe)** | Instalador firmado · 60 MB |
+| 🍎 Mac con procesador Apple (M1…M4) | **[Houdini-1.26.1210.1651-mac-arm64.dmg](https://github.com/nuvolacat/Houdini-Desktop/releases/download/v1.26.1210.1651/Houdini-1.26.1210.1651-mac-arm64.dmg)** | Firmado y notarizado por Apple · 93 MB |
+| 🍏 Mac con procesador Intel | **[Houdini-1.26.1210.1651-mac-x86_64.dmg](https://github.com/nuvolacat/Houdini-Desktop/releases/download/v1.26.1210.1651/Houdini-1.26.1210.1651-mac-x86_64.dmg)** | Firmado y notarizado por Apple · 102 MB |
+| 🐧 Linux (64 bits) | Próximamente | AppImage: un solo fichero, sin instalar |
+
+¿No sabes qué Mac tienes? Menú  → **Acerca de este Mac**: si pone «Chip Apple M…», el de procesador Apple; si pone «Procesador Intel», el de Intel.
 
 ### Instalación
 
