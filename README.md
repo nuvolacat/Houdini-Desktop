@@ -77,7 +77,7 @@ Cada edición enseña exactamente lo que su juego permite editar: mismo programa
 | 🪟 Windows 10/11 (64 bits) | **[Houdini-1.26.1210.1651-windows-x64.exe](https://github.com/nuvolacat/Houdini-Desktop/releases/download/v1.26.1210.1651/Houdini-1.26.1210.1651-windows-x64.exe)** | Instalador firmado · 60 MB |
 | 🍎 Mac con procesador Apple (M1…M4) | **[Houdini-1.26.1210.1651-mac-arm64.dmg](https://github.com/nuvolacat/Houdini-Desktop/releases/download/v1.26.1210.1651/Houdini-1.26.1210.1651-mac-arm64.dmg)** | Firmado y notarizado por Apple · 93 MB |
 | 🍏 Mac con procesador Intel | **[Houdini-1.26.1210.1651-mac-x86_64.dmg](https://github.com/nuvolacat/Houdini-Desktop/releases/download/v1.26.1210.1651/Houdini-1.26.1210.1651-mac-x86_64.dmg)** | Firmado y notarizado por Apple · 102 MB |
-| 🐧 Linux (64 bits) | Próximamente | AppImage: un solo fichero, sin instalar |
+| 🐧 Linux (64 bits) | **[Houdini-1.26.1210.1651-linux-x86_64.AppImage](https://github.com/nuvolacat/Houdini-Desktop/releases/download/v1.26.1210.1651/Houdini-1.26.1210.1651-linux-x86_64.AppImage)** | AppImage: un solo fichero, sin instalar · 108 MB |
 
 ¿No sabes qué Mac tienes? Menú  → **Acerca de este Mac**: si pone «Chip Apple M…», el de procesador Apple; si pone «Procesador Intel», el de Intel.
 
