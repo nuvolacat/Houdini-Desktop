@@ -17,6 +17,7 @@
 
 <p align="center">
   <a href="#️-descargas"><b>⬇️ Descargar la versión 1.26.1210.2058</b></a> ·
+  <a href="CHANGELOG.md"><b>📋 Novedades</b></a> ·
   <a href="https://foro.pcfsite.com/t/724"><b>💬 Hilo oficial</b></a> ·
   <a href="https://pcfsite.com"><b>🌐 pcfsite.com</b></a>
 </p>
@@ -89,7 +90,9 @@ Cada edición enseña exactamente lo que su juego permite editar: mismo programa
 
 ### Actualizaciones
 
-Houdini mira de vez en cuando si hay versión nueva y **te pregunta** antes de actualizar. Cada actualización va firmada: el programa comprueba la firma antes de instalar nada. También puedes buscarla a mano en **Ayuda → Buscar actualizaciones…**
+Houdini mira de vez en cuando si hay versión nueva y **te pregunta** antes de actualizar. Cada actualización va firmada: el programa comprueba la firma antes de instalar nada. También puedes buscarla a mano en **Ayuda → Acerca de Houdini → Buscar actualizaciones…**
+
+Qué trae cada versión: **[historial de cambios](CHANGELOG.md)**.
 
 ## 📀 Lo que necesitas
 
