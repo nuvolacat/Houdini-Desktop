@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <a href="#️-descargas"><b>⬇️ Descargar la versión 1.26.1210.2058</b></a> ·
+  <a href="#️-descargas"><b>⬇️ Descargar la versión 1.26.1211.0051</b></a> ·
   <a href="CHANGELOG.md"><b>📋 Novedades</b></a> ·
   <a href="https://foro.pcfsite.com/t/724"><b>💬 Hilo oficial</b></a> ·
   <a href="https://pcfsite.com"><b>🌐 pcfsite.com</b></a>
@@ -71,14 +71,16 @@ Cada edición enseña exactamente lo que su juego permite editar: mismo programa
 
 ## ⬇️ Descargas
 
-Última versión: **1.26.1210.2058** · [notas y versiones anteriores](../../releases)
+Última versión: **1.26.1211.0051**, la primera oficial · [notas de la versión](../../releases/latest)
+
+> Las versiones de prueba del 10 de diciembre (1.26.1210.\*) quedan descartadas y no se actualizan solas: si instalaste alguna, instala esta encima. Tus mods y tus juegos no se tocan.
 
 | Sistema | Descarga | |
 |---|---|---|
-| 🪟 Windows 10/11 (64 bits) | **[Houdini-1.26.1210.2058-windows-x64.exe](https://github.com/nuvolacat/Houdini-Desktop/releases/download/v1.26.1210.2058/Houdini-1.26.1210.2058-windows-x64.exe)** | Instalador firmado · 60 MB |
-| 🍎 Mac con procesador Apple (M1…M4) | **[Houdini-1.26.1210.2058-mac-arm64.dmg](https://github.com/nuvolacat/Houdini-Desktop/releases/download/v1.26.1210.2058/Houdini-1.26.1210.2058-mac-arm64.dmg)** | Firmado y notarizado por Apple · 93 MB |
-| 🍏 Mac con procesador Intel | **[Houdini-1.26.1210.2058-mac-x86_64.dmg](https://github.com/nuvolacat/Houdini-Desktop/releases/download/v1.26.1210.2058/Houdini-1.26.1210.2058-mac-x86_64.dmg)** | Firmado y notarizado por Apple · 103 MB |
-| 🐧 Linux (64 bits) | **[Houdini-1.26.1210.2058-linux-x86_64.AppImage](https://github.com/nuvolacat/Houdini-Desktop/releases/download/v1.26.1210.2058/Houdini-1.26.1210.2058-linux-x86_64.AppImage)** | AppImage: un solo fichero, sin instalar · 108 MB |
+| 🪟 Windows 10/11 (64 bits) | **[Houdini-1.26.1211.0051-windows-x64.exe](https://github.com/nuvolacat/Houdini-Desktop/releases/download/v1.26.1211.0051/Houdini-1.26.1211.0051-windows-x64.exe)** | Instalador firmado · 60 MB |
+| 🍎 Mac con procesador Apple (M1…M4) | **[Houdini-1.26.1211.0051-mac-arm64.dmg](https://github.com/nuvolacat/Houdini-Desktop/releases/download/v1.26.1211.0051/Houdini-1.26.1211.0051-mac-arm64.dmg)** | Firmado y notarizado por Apple · 96 MB |
+| 🍏 Mac con procesador Intel | *En camino: lo subo en unas horas* | Firmado y notarizado por Apple |
+| 🐧 Linux (64 bits) | *En camino: lo subo en unas horas* | AppImage: un solo fichero, sin instalar |
 
 ¿No sabes qué Mac tienes? Menú  → **Acerca de este Mac**: si pone «Chip Apple M…», el de procesador Apple; si pone «Procesador Intel», el de Intel.
 
@@ -90,7 +92,7 @@ Cada edición enseña exactamente lo que su juego permite editar: mismo programa
 
 ### Actualizaciones
 
-Houdini mira de vez en cuando si hay versión nueva y **te pregunta** antes de actualizar. Cada actualización va firmada: el programa comprueba la firma antes de instalar nada. También puedes buscarla a mano en **Ayuda → Acerca de Houdini → Buscar actualizaciones…**
+Houdini mira de vez en cuando si hay versión nueva y **te pregunta** antes de actualizar. Cada actualización va firmada: el programa comprueba la firma antes de instalar nada. También puedes buscarla a mano en **Configuración → Ayuda → Buscar actualizaciones…**
 
 Qué trae cada versión: **[historial de cambios](CHANGELOG.md)**.
 
@@ -103,9 +105,9 @@ Qué trae cada versión: **[historial de cambios](CHANGELOG.md)**.
 El editor web se cierra el **1 de enero de 2027**. Tus mods de la web los puedes traer a Houdini, enteros y tal como los tenías:
 
 1. En el editor web, entra en **Mis mods** y pulsa el botón **💻** del mod. Se descarga un fichero `.houdini`.
-2. En Houdini, ve a **Archivo → Mis mods → Importar mod…** y elige ese fichero.
+2. En Houdini, ve a **Mis mods → Importar mod…** y elige ese fichero.
 
-El mod se abre al momento para seguir editándolo. Solo necesitas tener configurado en **Archivo → Juegos** el juego del mod.
+El mod se abre al momento para seguir editándolo. Solo necesitas tener configurado en **Configuración → Juegos** el juego del mod.
 
 ## 💬 Ayuda y novedades
 
