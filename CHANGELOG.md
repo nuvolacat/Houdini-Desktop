@@ -7,6 +7,16 @@ El número de versión es la fecha y la hora de la compilación: **1.26.1211.005
 00:51. Cuanto más alto, más nueva. La que tienes instalada sale en **Configuración → Ayuda**, y el programa te
 avisa solo cuando hay una nueva.
 
+## 1.26.1211.1433 · 11 de diciembre de 2026
+
+### 🐛 Arreglos
+
+- **«Importar mod…» con la lista vacía.** En **Mis mods**, el botón solo se encendía con un mod elegido en la lista, así
+  que quien aún no tenía ningún mod en la app no podía importar el primero. Ahora está siempre disponible, como
+  «Nuevo mod…».
+- **Tablas en negro en Windows.** Con Windows en modo oscuro, la lista de **Mis mods** (y otras tablas vacías) salía con
+  el fondo negro aunque el programa estuviera en el tema claro. Ahora siguen el tema del programa.
+
 ## 1.26.1211.0051 · 11 de diciembre de 2026
 
 **Primera versión oficial de Houdini Desktop**, el editor de PCF como programa para **Windows, Mac y Linux**. Sustituye
