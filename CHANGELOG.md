@@ -7,6 +7,20 @@ El número de versión es la fecha y la hora de la compilación: **1.26.1211.005
 00:51. Cuanto más alto, más nueva. La que tienes instalada sale en **Configuración → Ayuda**, y el programa te
 avisa solo cuando hay una nueva.
 
+## 1.26.1211.2135 · 11 de diciembre de 2026
+
+### 🐛 Arreglos
+
+- **El juego no se encontraba si estaba más abajo de la carpeta elegida.** En **Configuración → Juegos**, si elegías una
+  carpeta que tenía el juego dos o tres niveles más abajo (por ejemplo «Archivos de programa» o una carpeta «Juegos»),
+  la app decía que allí no había ningún PCF. Ahora lo busca también más abajo. Pasaba sobre todo con PCF 7, 2000 y
+  2001, que no se pueden configurar con la ISO del CD.
+
+### ✨ Mejoras
+
+- **Juegos:** la pantalla explica que la ventana de «Elegir carpeta…» enseña solo carpetas y no ficheros, así que no
+  hay que buscar el MANAGER.EXE: se entra en la carpeta del juego y se pulsa «Seleccionar carpeta».
+
 ## 1.26.1211.1433 · 11 de diciembre de 2026
 
 ### 🐛 Arreglos
