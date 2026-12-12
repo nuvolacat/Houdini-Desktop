@@ -7,6 +7,25 @@ El número de versión es la fecha y la hora de la compilación: **1.26.1211.005
 00:51. Cuanto más alto, más nueva. La que tienes instalada sale en **Configuración → Ayuda**, y el programa te
 avisa solo cuando hay una nueva.
 
+## 1.26.1212.0051 · 12 de diciembre de 2026
+
+### 🐛 Arreglos
+
+- **La actualización automática no se instalaba en Windows.** Al pulsar «Actualizar ahora», la app se cerraba pero el
+  instalador no llegaba a arrancar: no se volvía a abrir y, al abrirla a mano, seguía pidiendo la misma
+  actualización. Arreglado. **Esta vez hay que instalarla a mano** (descárgala del enlace de abajo e instálala
+  encima); a partir de aquí las siguientes ya se instalan solas. Si la tienes instalada para todos los usuarios,
+  Windows pedirá permiso para instalarla: es normal.
+
+### ✨ Mejoras
+
+- **Juegos:** si eliges una carpeta de PCF 7 **sin la extensión** (solo con la base de la temporada 98/99), la app lo
+  dice tal cual: el editor trabaja con PCF 7 con la extensión y hace falta una instalación limpia con ella.
+- **Juegos:** cuando una carpeta no se reconoce, el aviso dice qué ficheros de base (.FDI) ha encontrado, para poder
+  ver qué pasa.
+- **Herramientas → CSV por país:** la pantalla explica dónde está el listado de jugadores: en el ZIP que baja
+  «Exportar…», en el fichero `jugadores.csv` (una fila por jugador, con sus medias), junto a `equipos.csv`.
+
 ## 1.26.1211.2135 · 11 de diciembre de 2026
 
 ### 🐛 Arreglos
