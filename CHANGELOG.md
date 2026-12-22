@@ -7,6 +7,301 @@ El número de versión es la fecha y la hora de la compilación: **1.26.1211.005
 00:51. Cuanto más alto, más nueva. La que tienes instalada sale en **Configuración → Acerca de**, y el programa te
 avisa solo cuando hay una nueva.
 
+## 1.26.1222.1741 · 22 de diciembre de 2026
+
+### ✨ Novedades
+
+- **Alineación: cada titular, en su puesto, como lo ve el juego.** La lista de Alineación tiene una columna nueva,
+  «En la táctica», con la línea del hueco que ocupa cada titular y un ✓ o un ✗. En PCF 7, 2000 y 2001 es la regla
+  del propio juego, sacada de su ejecutable: la línea es el color de la fila en su pantalla de Táctica, y el ✗ sale
+  justo en los jugadores a los que el juego pone el triángulo rojo y la moral a 94. Eso pasa cuando su demarcación
+  (la primera de su ficha: lateral derecho, media punta izquierda…) no encaja en el sitio que ese hueco ocupa en la
+  táctica. En las demás ediciones, el ✗ marca a quien juega en un hueco que no es de su línea. Arriba se cuenta cuántos
+  hay con ✗ (la leyenda de encima de la lista lo explica), la columna «Puesto» enseña la demarcación de cada jugador, y el botón **Ordenar por puesto** recoloca el once para que encajen todos los que se pueda, sin cambiar
+  quién juega; luego, «Guardar cambios». (Petición de Altza y gigantix en el foro.)
+
+### 🐛 Arreglos
+
+- **«Once por media» y «Actualizar plantilla» dejaban jugadores fuera de su puesto, sobre todo en PCF 2000 y 2001.**
+  El once se colocaba siempre como portero, defensas, medios y delanteros por orden, pero en muchas tácticas los
+  huecos no van en ese orden, así que quedaban medios en huecos de delantero y al revés. Ahora cada titular va donde
+  el juego lo da por bueno. Sobre la base de fábrica, el juego marca con triángulo a la mitad de jugadores que antes:
+  de 4.973 a 2.629 en PCF 7, de 5.194 a 2.570 en 2000 y de 7.371 a 3.562 en 2001. Ningún equipo queda peor que
+  de fábrica. (Aviso de gigantix y Altza en el foro.)
+- **PCF 7: las formaciones de «Once por media» son ahora las del juego.** Las diez que traía Houdini eran una
+  cuadrícula con cada jugador fijo en un punto, y el 4-4-2 no era el que pone el botón del juego: el juego marcaba
+  con triángulo a todo el once, portero incluido. Ahora son las del propio juego, con los delanteros en los huecos 8
+  y 9, como en su 4-4-2.
+- **PCF 2000 y 2001: los jugadores sin ficha con el club ya no entran en el once.** «Once por media» podía meter en
+  el once a un jugador sin ficha con el club (Litmanen en el Barcelona de 2001, por ejemplo). El juego no lo alinea,
+  así que al bajar el mod los de detrás subían un hueco y volvían a quedar medios en huecos de delantero. Ahora se
+  quedan fuera del cálculo, y en la lista de Alineación salen al final, como en el juego.
+
+## 1.26.1221.1138 · 21 de diciembre de 2026
+
+### ✨ Novedades
+
+- **Actualizar un club con las mismas opciones que un país.** «⟳ Actualizar plantilla» (en la ficha del equipo y en
+  Herramientas → Actualizar plantillas) abre ahora un diálogo como el de «Actualizar país»: eliges si traer las medias
+  reales y las fotos (y su fondo), la temporada y, en PCF 7, 2000 y 2001, si conservar a los jugadores que ya están en
+  la base y reutilizar fichas de libres. El equipo se queda en su división. (Petición de Altza en el foro.)
+
+### 🐛 Arreglos
+
+- **España en temporadas antiguas: equipos repetidos o fuera de su división.** En la 97-98 el Atlético Madrileño no
+  se reconocía como el filial del Atlético y otro equipo de Segunda acababa con su nombre (el filial salía dos veces),
+  y el CD Badajoz se quedaba fuera de Segunda porque se tomaba por el club refundado en 2012. Las listas de temporadas
+  pasadas que ya estaban guardadas se vuelven a pedir una vez con el arreglo. (Aviso de Altza en el foro.)
+
+## 1.26.1220.2114 · 20 de diciembre de 2026
+
+### 🐛 Arreglos
+
+- **«Descargar mod» daba «error 500» al final si el nombre del mod llevaba tildes o eñes** (por ejemplo «Fútbol»).
+  El ZIP se preparaba bien, pero fallaba al entregarlo. Ahora se descarga con su nombre tal cual. (Aviso de eboke
+  en el foro.)
+
+## 1.26.1220.1623 · 20 de diciembre de 2026
+
+### ✨ Novedades
+
+- **Alineación: doble clic en un jugador abre su ficha.** Funciona en la lista, en las camisetas del campo y en el
+  banquillo. Si tienes intercambios sin guardar, pregunta antes de salir. (Sugerencia de Altza en el foro.)
+
+## 1.26.1219.2117 · 19 de diciembre de 2026
+
+### 🐛 Arreglos
+
+- **PCF 5.0 y 6.0: «Crear jugador» decía que no quedaban fichas libres cuando sí quedaban.** Al contar las fichas de
+  jugador ocupadas se sumaban también las de los jugadores que cada equipo tenía en el juego original y que ya no
+  están, porque se fueron al actualizar a la temporada nueva. Un mod con la base ampliada a 61 países y 19.411
+  jugadores salía con las 22.060 fichas ocupadas. Ahora solo cuentan los jugadores que de verdad están en algún
+  equipo: vale para crear jugadores, pasarlos a un club, ampliar países y actualizar plantillas. Basta con abrir el mod
+  con esta versión; no hay que volver a actualizarlo.
+
+## 1.26.1219.1410 · 19 de diciembre de 2026
+
+### ✨ Mejoras
+
+- **Alineación más despejada.** «Once por media» se queda solo en la barra, junto a la formación. «Dorsales 1-11 al
+  once» y «Numerar por posición» siguen ahí, juntos en el menú «Dorsales».
+- **Las ventanas de abrir y guardar recuerdan la carpeta.** Se abren en la última carpeta de la que elegiste algo, en
+  vez de empezar siempre en tu carpeta personal: escudos, camisetas, tipografías, imágenes en bloque, ISO, importar
+  mods y guardar ficheros.
+
+### 🐛 Arreglos
+
+- **«Crear jugador» con el mod lleno dice por qué no puede.** Si la base ampliada a muchos países ha gastado todas las
+  fichas de jugador que admite PCF 5.0/6.0, salía el aviso genérico «algo ha fallado». Ahora explica el motivo y cómo
+  liberar sitio: borrar los equipos añadidos que no uses (Equipos → Explorar → Libres → «Borrar los añadidos») o
+  ampliar menos países.
+
+## 1.26.1218.1210 · 18 de diciembre de 2026
+
+### 🐛 Arreglos
+
+- **PCF7: la partida ya no se cierra al empezar una temporada por un grupo de 2ª B con huecos.** El MANAGER.EXE
+  guarda una reserva fija de 5 equipos para sustituir a los filiales que tienen que dejar la 2ª B. De fábrica son los
+  5 clubes españoles sin liga, pero en un mod esos códigos pueden ser equipos que ya juegan. El juego los metía en una
+  segunda plaza y, cuando subían, el grupo se quedaba con huecos: al arrancar la liga siguiente, «el manager no ha
+  podido continuar». Ahora, al generar el mod, la reserva apunta a clubes que de verdad no juegan ninguna liga. Las
+  partidas ya empezadas llevan la reserva vieja dentro: hay que empezar una nueva con el mod generado otra vez.
+
+## 1.26.1217.1111 · 17 de diciembre de 2026
+
+### 🐛 Arreglos
+
+- **«Equipación del simulador» vuelve a salir en PCF 5.0 y 6.0.** La pestaña de Gráficos → Escudos y equipaciones
+  desaparecía en todas las instalaciones, porque dependía del catálogo de equipaciones prehechas, que la app no lleva.
+  Ahora sale siempre que el juego tenga la equipación del simulador: puedes ver la 1ª y la 2ª, descargarlas, editar el
+  dibujo e importarlas.
+- **Escudos que se actualizaban transparentes.** Con la fuente «Transfermarkt en vivo», escudos con zonas blancas como
+  el del Real Valladolid llegaban con el blanco borrado y en el juego salían transparentes. Ahora esos huecos se
+  rellenan de blanco también cuando los rodea un borde suavizado.
+
+## 1.26.1216.1400 · 16 de diciembre de 2026
+
+### ✨ Mejoras
+
+- **El dibujo de la táctica ya no amontona a los jugadores (PCF7, PCF2000 y PCF2001).** Estos juegos guardan 40
+  posiciones por jugador, una por cada zona del balón, y la pestaña Táctica pintaba la media de las 40. Dos jugadores
+  que se cruzan de banda acababan con la misma media y salían uno encima del otro, aunque en el partido nunca
+  coincidan: el 8 y el 11 del Tenerife de fábrica, por ejemplo. Ahora cada disposición pinta una situación real del
+  partido: **Normal**, con el balón en el centro del campo; **Repliegue**, la misma sin el balón; y **Ataque**, con
+  el balón pasado el medio campo. Arrastrar sigue moviendo lo mismo que antes, y la ficha queda donde la sueltas. En
+  PCF2001 los clubes con fichas pegadas en el dibujo pasan de 53 a ninguno.
+
+## 1.26.1216.1144 · 16 de diciembre de 2026
+
+### 🐛 Arreglos
+
+- **«Elegir club» no encontraba nada en temporadas pasadas.** Con Transfermarkt como fuente, buscar «Fútbol Club
+  Barcelona» con la 98-99 decía «Sin resultados»: solo se miraban los clubes ya descargados de esa temporada, y en la
+  app al principio no hay ninguno. Ahora se busca en Transfermarkt y sale cualquier club, con su plantilla de la
+  temporada elegida.
+
+## 1.26.1215.2101 · 15 de diciembre de 2026
+
+### ✨ Mejoras
+
+- **Media del equipo en la plantilla.** Como en el editor web, en la pestaña Plantilla de cada equipo tienes «Media
+  del equipo: 77 → [número] Aplicar», con «y el resto» y «Restaurar medias»: sube o baja la media de toda la
+  plantilla de una vez. Antes solo estaba en Club → Datos del club, al final del formulario.
+
+### 🐛 Arreglos
+
+- **PCF 6.0 Oro con otro año: pantallas con los colores revueltos.** Al descargar un mod con el año de la temporada
+  cambiado, el `manager.exe` llevaba reescritas las dos rutinas que calculan el día de la semana, y el juego arrancaba
+  con la pantalla de inicio y las siguientes descompuestas. Ahora el `manager.exe` sale igual que el del editor web,
+  que va bien. Afecta a 5.0 y 6.0; en PCF 2001 la segunda rutina también se deja como la trae el juego. Vuelve a
+  descargar el mod para tener el `manager.exe` bueno.
+- **PCF7 con otro año: el día de la semana ya no se corrige solo.** Es el mismo tipo de retoque en el código del
+  juego y no está probado en partida, así que al cambiar el año ya no se aplica. La casilla «Corregir el día de la
+  semana» sigue junto al año, marcada como en pruebas, para quien quiera probarla.
+- **Temporadas pasadas en PCF7, 2000 y 2001: fotos de Dinamic.** Con «Conservar a los jugadores que ya están en la
+  base» (marcada por defecto en las temporadas pasadas), esos jugadores se quedaban con la foto del juego original
+  aunque marcaras «Fotos»: al pasar un PCF7 a la 95-96 casi toda la plantilla salía con las fotos de siempre. Ahora
+  también reciben la foto de hoy. Si no se encuentra ninguna, conservan la de Dinamic, nunca la silueta.
+
+## 1.26.1215.0032 · 15 de diciembre de 2026
+
+### 🆕 Novedades
+
+- **CSV de un solo equipo.** En Herramientas → CSV por país puedes elegir un equipo en vez de todo el país: el ZIP trae
+  solo sus filas. Se vuelve a subir igual, con su país elegido.
+
+### 🐛 Arreglos
+
+- **ISO de PCF 4.0 y 5.0 que no se reconocían.** Si la base del CD no era exactamente la que conozco (otra tirada,
+  como la 4.5), la ISO se quedaba solo con el PCF 3.0 que trae al lado y no decía nada. Ahora sale también, avisando
+  de que su base es distinta, y se usa tal cual si el editor la puede abrir.
+- **CD de PCF 5.0 Oro y 6.0 Oro:** ahora dicen que también traen PCF 4.0 (recortado, sin las fotos de estadios ni los
+  escudos grandes) y, el de 6.0 Oro, PCF 5.0 comprimido dentro de su instalador. Ninguno de los dos se puede usar
+  desde ese CD; para editarlos hace falta la ISO de su propio CD.
+- **Temporadas pasadas: filiales con la plantilla del primer equipo.** Si un filial no estaba en las fuentes, se
+  buscaba por su nombre y podía quedarse con el primer equipo: el Athletic B de la 97-98 salía con la plantilla
+  entera del Athletic. Ahora solo vale un filial de verdad, de su país y de su club (Bilbao Athletic, Real Madrid
+  Castilla, Atlético Madrileño, Barcelona Atlètic, Deportivo Fabril, Deportivo Aragón, Rayo Cantabria, Sporting
+  Atlético, Sevilla Atlético, Valencia Mestalla, Betis Deportivo, Valladolid Promesas…); si no hay ninguno seguro, el
+  equipo conserva la que tenía.
+- **Barcelona B, Real Madrid B y Atlético B no se actualizaban:** la búsqueda en Transfermarkt llevaba las comillas
+  del nombre del juego («"B"») y fallaba.
+- **«Actualizar una selección de equipos…» iba siempre con la temporada actual:** ahora usa la temporada elegida.
+- En temporadas pasadas, el aviso de los equipos que no se actualizan ya no dice «no hay plantilla actual»: dice que
+  Transfermarkt no tiene su plantilla de esa temporada. Pasa con muchos equipos de 2ª B de los 90.
+
+## 1.26.1214.1113 · 14 de diciembre de 2026
+
+### 🆕 Novedades
+
+- **Actualizar con temporadas pasadas.** Con Transfermarkt como fuente, en «Actualizar» puedes elegir cualquier
+  temporada desde la 90-91 para armar un mod retro: plantillas, dorsales y entrenadores de esa temporada en todos
+  los países a la vez. Las medias salen del valor de mercado de la época (las de EA son las de hoy) y las fotos son
+  las actuales del jugador. También se puede elegir la temporada al sincronizar una plaza con un club y al volver a
+  buscar las fotos de una plantilla. El selector ya existía, pero en la app no aparecía nunca.
+
+## 1.26.1213.1937 · 13 de diciembre de 2026
+
+### 🆕 Novedades
+
+- **PCF 7: Serie A con 20 equipos.** En MANAGER.EXE hay un ajuste nuevo para que la Serie A se juegue con 20
+  equipos: 38 jornadas, clasificación de 20 y descienden los cuatro últimos. Al activarlo eliges los dos equipos
+  que entran, de cualquier país, entre los que no juegan ninguna liga; pasan a ser italianos. Desde entonces la
+  Serie A tiene 20 plazas en Competiciones y en «Actualizar», y el calendario sigue el orden de la lista y el año
+  del mod. Funciona con cualquier Serie A, también con la de tu mod: el parche original solo aceptaba la suya y
+  daba «incompatible» con todas las demás.
+- **PCF 7: 1ª RFEF.** Otro ajuste convierte la 2ª B en la 1ª RFEF: dos grupos de 20 en vez de cuatro, y suben
+  directos los dos primeros de cada grupo. Los equipos españoles que se quedan sin liga pueden jugar la Copa del
+  Rey y sustituir a un filial que baje; esa reserva se hace sola al descargar con los equipos de tu mod.
+- Los dos vienen de la v7.9 del editor HTML de PCF 7 que comparte la comunidad, comprobados byte a byte. Las
+  partidas guardadas con la estructura anterior dejan de servir.
+
+### 🐛 Arreglos
+
+- **Plantilla, Gráficos del equipo, Entrenador y Actualizar seguían en el equipo anterior.** Si elegías otro equipo
+  en la ficha del equipo y volvías a una de esas pantallas, seguía enseñando el de antes (por ejemplo, tras quitar
+  un jugador duplicado y pasar al siguiente equipo) y había que cerrar el mod y volver a abrirlo. Ahora siguen al
+  equipo elegido; en Actualizar, el botón de actualizar el equipo ya no apunta al anterior.
+
+**Repaso general de la aplicación.** He revisado Houdini pantalla a pantalla en las siete ediciones; esto es lo
+que estaba mal:
+
+- **Datos que se perdían o se guardaban en el sitio equivocado**
+  - Si se cambiaba de equipo mientras llegaba una respuesta lenta, esa respuesta se pintaba, o se guardaba, en el
+    equipo nuevo. Pasaba en la ficha del jugador, en el entrenador, en la plantilla y en los gráficos (escudo,
+    camiseta, foto desde internet). Ahora cada respuesta solo vale para el equipo que la pidió.
+  - Si el disco estaba lleno o el antivirus bloqueaba un fichero, el mod no se guardaba y no se avisaba. Ahora
+    se reintenta y, al cerrar, Houdini avisa de los mods que no se han podido guardar antes de salir.
+  - La altura, el peso, el dorsal y el slot ocupan un byte en el fichero: si se ponía más de 255, se guardaba
+    otro número sin avisar (una altura de 300 quedaba en 44). Ahora no se puede pasar de 255, y en la lista de
+    la plantilla el dorsal ya no se queda en 99.
+  - Lo escrito en la lista de la plantilla se perdía al pasar a Fichas. En «Mejores jugadores» se perdía al
+    buscar, filtrar u ordenar. En los nombres de cantera y de país se perdía al elegir otro país o idioma. Ahora
+    se pregunta antes.
+  - PCF 3: dos cambios rápidos en las tablas de competiciones podían escribir en el campo equivocado.
+  - PCF 4: los colores de la equipación sin guardar se perdían al cambiar de equipo. Ahora se pregunta si
+    guardarlos.
+  - «Aplicar al juego» con el juego abierto dejaba unos ficheros nuevos y otros viejos. Ahora, si no puede
+    cambiarlos todos, no cambia ninguno y lo dice.
+  - Si al volver a preparar un juego fallaba el último paso, la base anterior desaparecía. Ahora se recupera.
+- **Fallos al usar la app**
+  - Ya no pueden abrirse dos Houdini a la vez: se pisaban los autoguardados de los mismos mods. Al abrir el
+    segundo, sale el que ya estaba abierto.
+  - Al cerrar con una tarea larga en marcha, el programa seguía vivo sin ventana. Ahora se cierra del todo.
+  - Si se abría un mod mientras otro seguía cargando, se quedaba abierto el que acababa último. Ahora se queda el
+    último que pediste.
+  - En los diálogos de progreso y en el de actualizaciones, Esc y la X no cancelaban.
+  - Los errores al abrir o guardar un fichero en Windows (permisos, OneDrive) cerraban la operación sin decir
+    nada.
+  - PCF 5.0/6.0: doble clic en «Duplicados» daba error en vez de abrir la ficha.
+  - PCF 4: la tecla Supr quitaba jugadores aunque esa edición no lo permite.
+  - PCF 3: después de intercambiar la división de dos equipos, la ficha enseñaba el otro equipo.
+  - Un valor del fichero que no estaba en las opciones dejaba el desplegable vacío. Ahora sale con «(del
+    fichero)».
+  - «Dorsales 1-11» y «Dorsales por orden» no tenían en cuenta la alineación cambiada y sin guardar.
+  - En el editor hexadecimal, escribir en la columna de texto cambiaba bytes que no se habían tocado.
+  - En Actualizar, el botón se quedaba en «Importando…» si la tarea se había lanzado o terminado desde Tareas.
+    Y ya no se puede cambiar la fuente de datos con una actualización en marcha: quedaba con dos fuentes mezcladas.
+  - «Reanudar» una actualización de una temporada pasada seguía con la temporada actual: la mitad de los equipos
+    quedaban de una y la otra mitad de otra.
+  - En Competiciones, un arrastre o un clic mientras se guardaba otro cambio parecía hecho y no se guardaba. Si
+    guardar un participante fallaba, el desplegable enseñaba lo que no se había guardado.
+  - En el editor de textos .GRC el cursor saltaba al final con cada tecla.
+  - Las listas de equipos de cada pantalla no se enteraban de los equipos nuevos, renombrados o movidos hasta
+    volver a abrir el mod.
+- **Modo oscuro:** avisos y notas con texto claro sobre fondo casi blanco, ilegibles. Ahora siguen el tema.
+- **Linux:** los puntos de restauración (y los cambios del editor hexadecimal) podían no volver a abrirse.
+- **Linux:** en distribuciones sin `libxcb-cursor`, Houdini no arrancaba («could not load the Qt platform plugin
+  xcb»). Ahora la AppImage la lleva de respaldo.
+- **Windows:** al actualizar, quedaban módulos de la versión anterior que podían cargarse en lugar de los nuevos.
+
+## 1.26.1213.1210 · 13 de diciembre de 2026
+
+### 🆕 Novedades
+
+- **Nuevo mod desde la ISO del CD original, sin instalar el juego.** Al crear un mod ya no hay que buscar la
+  carpeta del juego instalado: eliges la imagen (ISO, .bin/.cue, .img, .mdf o .nrg) de tu CD original y Houdini
+  reconoce el juego y copia lo que necesita. Tu ISO no se toca. Si el CD trae más de un juego (las Ediciones de
+  Oro traen también PCF 3.0), te pregunta con cuál vas a trabajar. Solo valen los CD originales: si la base de
+  la imagen está modificada, te lo dice y no la usa. Los juegos que ya tienes listos salen debajo, para no tener
+  que elegir la ISO en cada mod.
+- **PCF 7, PCF 2000 y PCF 2001 también desde sus CD.** Su base va dentro del instalador del CD, y Houdini la saca
+  sin ejecutar nada, en Windows, Mac y Linux:
+  - **PCF 7** pide después la ISO del CD de la Extensión (o la del CD de PCF 7, si empiezas por la Extensión).
+  - **PCF 2000**, igual: el CD del juego y el de la Extensión.
+  - **PCF 2001** pide después la carpeta con las 13 actualizaciones oficiales (PCFACT01.exe… PCFACT12.exe y
+    PCFPATCH.EXE, tal como se descargaron, o la ISO que las contiene) y las aplica en su orden con el parcheador
+    original, para dejarlo en la versión 3.6. No se ejecuta ninguna: tarda medio minuto.
+- **Importar un mod de un juego que aún no tienes** te pide directamente la ISO de ese juego y lo importa a
+  continuación.
+
+### ✨ Mejoras
+
+- **Fuera «Configuración → Juegos».** Los juegos se preparan solos al crear el mod desde la ISO, así que la
+  pantalla para elegir carpetas ya no hace falta. Los juegos que ya tenías listos siguen ahí: salen en «Nuevo mod».
+- **PCF 7: «Corregir el día de la semana» viene marcada.** Al cambiar el año, el calendario se corrige solo;
+  desmárcala solo si notas algo raro.
+
 ## 1.26.1212.1531 · 12 de diciembre de 2026
 
 ### 🆕 Novedades
