@@ -7,6 +7,27 @@ El número de versión es la fecha y la hora de la compilación: **1.26.1211.005
 00:51. Cuanto más alto, más nueva. La que tienes instalada sale en **Configuración → Acerca de**, y el programa te
 avisa solo cuando hay una nueva.
 
+## 1.26.1222.2156 · 22 de diciembre de 2026
+
+### ✨ Novedades
+
+- **Alineación: la demarcación de cada jugador, en todas las ediciones.** La columna «Puesto» enseña ahora la
+  demarcación concreta (lateral derecho, medio centro organizador, delantero centro…) también en PCF 4.0, 5.0 y 6.0,
+  no solo en 7, 2000 y 2001. En esas ediciones el ✓ de «En la táctica» solo mira la línea del hueco (defensa, medio o
+  delantero), no el lado, y la leyenda de encima de la lista ya lo dice. (Petición de Altza en el foro.)
+
+### 🐛 Arreglos
+
+- **La app pedía actualizar en cada arranque.** La 1.26.1222.1741 llevaba dentro el número de la versión anterior y
+  se creía desactualizada. Al instalar esta, el aviso deja de salir. (Aviso de Altza en el foro.)
+- **Jugadores jóvenes con medias bajísimas al actualizar sin medias de EA.** Al actualizar sin «medias reales» o una
+  temporada en la que no hay datos de EA, a los jugadores muy jóvenes se les ponía un tope por edad aunque su valor de
+  mercado dijera otra cosa: Lamine Yamal salía con 58 y Endrick con 62, y acababan entre los no convocados. El tope es
+  solo para los canteranos sin valor de mercado; con valor, cuenta su valor. Además, la edad se mide en la temporada
+  que se actualiza. (Aviso de gigantix en el foro.)
+- **Mac: la app no arrancaba en macOS 12 y 13.** La parte gráfica que lleva dentro pedía macOS 14.4 o más nuevo, y en
+  Ventura no hacía nada al abrirla. Vuelve a funcionar desde macOS 12 (Monterey). (Aviso de julifos en el foro.)
+
 ## 1.26.1222.1741 · 22 de diciembre de 2026
 
 ### ✨ Novedades
