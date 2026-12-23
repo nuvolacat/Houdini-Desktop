@@ -7,6 +7,28 @@ El número de versión es la fecha y la hora de la compilación: **1.26.1211.005
 00:51. Cuanto más alto, más nueva. La que tienes instalada sale en **Configuración → Acerca de**, y el programa te
 avisa solo cuando hay una nueva.
 
+## 1.26.1223.1023 · 23 de diciembre de 2026
+
+### 🔧 Mejoras
+
+- **Medias por valor de mercado, con la edad.** En la app de escritorio la media de cada jugador sale de su valor de
+  mercado. Ese valor lleva la edad dentro: a igual nivel, un chaval vale mucho más que un veterano, así que los jóvenes
+  salían por encima de lo que son y los veteranos muy por debajo (Courtois 81, Szczęsny 62). Ahora la media tiene en
+  cuenta la edad del jugador en la temporada que se actualiza, con la misma proporción que usan las medias originales
+  de PCF 6.0 y PCF 2001: Courtois sale con 86, Rüdiger con 80 y Lamine Yamal con 92. Además, la media que enseña el
+  juego queda a dos puntos de la calculada (antes podía irse hasta nueve). Los demás atributos siguen variando de un
+  jugador a otro. (Aviso de gigantix en el foro.)
+- **Actualizar: fuera la casilla «Medias reales».** En la app de escritorio no cambiaba nada. Ahora el diálogo dice
+  cómo se calculan las medias.
+
+### 🐛 Arreglos
+
+- **Explorar contaba los jugadores de las plantillas antiguas.** En un mod con la base ampliada, Explorar enseñaba los
+  jugadores que traía el juego (19.411 en un 6.0 ampliado a 940 equipos) aunque, una vez actualizados, los equipos
+  tuvieran plantillas más largas y el mod llenara las 22.060 fichas que admite el juego. Ahora cuenta los jugadores que
+  hay de verdad. Y «Ampliar la base» deja sitio para que los equipos crezcan al actualizarlos: solo crea los que
+  caben una vez actualizado todo. (Aviso de gigantix en el foro.)
+
 ## 1.26.1222.2156 · 22 de diciembre de 2026
 
 ### ✨ Novedades
