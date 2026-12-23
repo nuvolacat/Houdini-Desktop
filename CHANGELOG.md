@@ -7,6 +7,21 @@ El número de versión es la fecha y la hora de la compilación: **1.26.1211.005
 00:51. Cuanto más alto, más nueva. La que tienes instalada sale en **Configuración → Acerca de**, y el programa te
 avisa solo cuando hay una nueva.
 
+## 1.26.1223.1311 · 23 de diciembre de 2026
+
+### 🔧 Mejoras
+
+- **Alineación en PCF 6.0, 6.0 Oro y 5.0 Oro con la regla del propio juego.** En Equipos → Alineación, el ✓/✗ de cada
+  titular sale ahora de cómo lo decide el juego: cada demarcación tiene su zona del campo y, si el hueco de la táctica
+  no cae dentro, el jugador pierde 15 puntos de moral. Además, si el hueco es de otra línea (un defensa en un hueco de
+  medio, por ejemplo), el juego le deja la media a ¾. Al pasar el ratón por encima, el editor dice cuál de las dos
+  falla. Es el caso del lateral derecho puesto en la izquierda, que antes daba por bueno. Comprobado dentro del juego
+  con la moral de la pantalla de Alineación. (Aviso de Altza en el foro.)
+- **«Ordenar por puesto» y Actualizar plantillas** colocan el once con esa regla en esas ediciones.
+- **PCF 5.0 Oro: aviso de un fallo del juego.** Por un error del propio juego, nunca da por buenos a porteros,
+  laterales derechos ni centrales derechos: pierden 15 de moral los pongas donde los pongas. El editor lo explica para
+  que no pierdas el tiempo moviéndolos.
+
 ## 1.26.1223.1023 · 23 de diciembre de 2026
 
 ### 🔧 Mejoras
