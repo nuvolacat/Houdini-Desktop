@@ -7,6 +7,15 @@ El número de versión es la fecha y la hora de la compilación: **1.26.1211.005
 00:51. Cuanto más alto, más nueva. La que tienes instalada sale en **Configuración → Acerca de**, y el programa te
 avisa solo cuando hay una nueva.
 
+## 1.26.1223.1426 · 23 de diciembre de 2026
+
+### 🐛 Arreglos
+
+- **Plantilla: el orden no se rehacía tras actualizar un equipo.** Al actualizar, los jugadores nuevos entran en los
+  mismos huecos que los de antes, y la Plantilla los seguía ordenando con los datos de la plantilla anterior hasta
+  reiniciar la app. Ahora, al pulsar Puesto, Dorsal o Media se reordena con los datos de ahora, y después de
+  actualizar el orden se rehace solo. (Aviso de Altza en el foro.)
+
 ## 1.26.1223.1311 · 23 de diciembre de 2026
 
 ### 🔧 Mejoras
