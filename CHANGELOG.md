@@ -7,6 +7,18 @@ El número de versión es la fecha y la hora de la compilación: **1.26.1211.005
 00:51. Cuanto más alto, más nueva. La que tienes instalada sale en **Configuración → Acerca de**, y el programa te
 avisa solo cuando hay una nueva.
 
+## 1.26.1223.2041 · 23 de diciembre de 2026
+
+### 🔧 Mejoras
+
+- **Alineación en PCF 6.0, 6.0 Oro y 5.0 Oro: cada castigo del juego con su marca.** En la columna «En la táctica»,
+  ✗ en rojo quiere decir que la demarcación no encaja en el hueco (15 puntos menos de moral) y ¾ en ámbar, que encaja
+  (la moral no baja) pero el hueco es de otra línea (media a ¾). Antes los dos salían con el mismo ✗ y parecía que
+  fallaba la demarcación aunque el juego no bajara la moral. Debajo se cuenta cuántos pierden moral y cuántos juegan
+  con la media a ¾. Además, cuando el hueco vale para la línea del jugador, la columna enseña la suya (antes salía
+  «DEF ✓» al lado de un centrocampista). (Aviso de Altza en el foro.)
+- **Indicadores con colores más vivos** en el tema claro y en el oscuro. (Petición de Altza en el foro.)
+
 ## 1.26.1223.1426 · 23 de diciembre de 2026
 
 ### 🐛 Arreglos
