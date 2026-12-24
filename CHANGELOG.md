@@ -7,6 +7,43 @@ El número de versión es la fecha y la hora de la compilación: **1.26.1211.005
 00:51. Cuanto más alto, más nueva. La que tienes instalada sale en **Configuración → Acerca de**, y el programa te
 avisa solo cuando hay una nueva.
 
+## 1.26.1224.0955 · 24 de diciembre de 2026
+
+### ✨ Novedades
+
+- **PCF 2001: Rusia, liga nueva de prueba (MANAGER.EXE, apartado «Liga nueva (prueba): Rusia», casilla «Añadir la liga de Rusia (prueba técnica)», apagada por defecto).**
+  Añade Rusia con dos divisiones de 18, que funcionan como las de Portugal: se elige al empezar partida y sale en la
+  pantalla de inicio. Juegan los clubes rusos de tu mod, de mejor a peor media. Para tener los de la liga actual,
+  marca la casilla y haz después «Actualizar todo» con «Ampliar la base de datos». Hoy la fuente trae la 1ª rusa, así que la
+  2ª se completa con clubes de Polonia, República Checa y Hungría, que no juegan en ninguna liga. Hace falta
+  **empezar partida nueva**: las guardadas antes de activarlo no se pueden cargar. La bandera y los gráficos de la
+  liga son, de momento, los de Portugal. Es una prueba: si algo falla en el juego, contadlo en el foro.
+- **PCF 2001: más reglas de MANAGER.EXE, todas apagadas por defecto:**
+  - plazas para la Copa de Europa, la UEFA y la Intertoto, de 0 a 4 por país;
+  - premios de la Copa de Europa y de la UEFA, de ×0,5 a ×4, cada copa por separado;
+  - fin de temporada antes de la Intertoto: las 16 fechas de la Copa de la Liga, editables, con un calendario que
+    acaba el 15 de junio;
+  - calendario propio de la Serie C1 (grupos A y B) y de la Primera argentina.
+- **Créditos:** la idea de estas reglas y de la liga nueva parte del mod «Ligas del Mundo» de queque, de
+  pcfutbolmania. El código es de Houdini.
+
+### 🐛 Arreglos
+
+- **Alineación en 5.0 y 6.0:** el banquillo se separa en «Convocados (n/5)», puestos 12 a 16, y «No convocados». Al
+  mover a un jugador, la lista ya no vuelve arriba. (Altza en el foro.)
+- **Tema oscuro:** el texto de la fila seleccionada sale en blanco en todas las tablas, no casi negro sobre el azul.
+  (Altza en el foro.)
+
+## 1.26.1223.2309 · 23 de diciembre de 2026
+
+### 🐛 Arreglos
+
+- **Alineación: la formación del desplegable llega a la táctica.** Elegir una formación en el desplegable de
+  Alineación pone ya el dibujo de la táctica (sin cambiar quién juega) y se ve al momento en Táctica. Antes ese
+  desplegable solo valía para «Once por media»: si lo cambiabas sin pulsar el botón, la táctica seguía con el dibujo
+  de antes. «Once por media» coloca a los mejores en esa formación y «Ordenar por puesto» recoloca a los de ahora.
+  (Aviso de Altza en el foro.)
+
 ## 1.26.1223.2041 · 23 de diciembre de 2026
 
 ### 🔧 Mejoras
