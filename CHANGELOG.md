@@ -7,6 +7,50 @@ El número de versión es la fecha y la hora de la compilación: **1.26.1211.005
 00:51. Cuanto más alto, más nueva. La que tienes instalada sale en **Configuración → Acerca de**, y el programa te
 avisa solo cuando hay una nueva.
 
+## 1.26.1226.1016 · 26 de diciembre de 2026
+
+### ✨ Novedades
+
+- **PCF 2001: dorsales del 1 al 99 (MANAGER.EXE, apartado «Dorsales», casilla «Dorsales del 1 al 99», apagada por
+  defecto).** De fábrica el juego llega al 50. Con la casilla, la pantalla Dorsales del juego tiene 99 botones en
+  vez de 50, y al incorporar un jugador el juego respeta su dorsal hasta el 99. La idea viene también del mod
+  «Ligas del Mundo» de queque.
+- **PCF 2001: cupo de extranjeros por liga** (en «Comunitarios por liga», una casilla por liga): con ella marcada,
+  en esa liga cuentan como extranjeros todos los jugadores de fuera del país menos los de su lista. Los mods que ya
+  tenían excepciones siguen igual. También parte de «Ligas del Mundo», de queque.
+
+### 🔧 Mejoras
+
+- **PCF 2001, Rusia (liga nueva de prueba):**
+  - los partidos de las dos divisiones rusas se juegan: cada una tiene su propio calendario con sus clubes;
+  - Rusia se puede elegir en la pantalla de inicio y en las demás listas de países del juego (Clasificación,
+    Buscar equipo, Las competiciones…);
+  - en la liga rusa, los propios rusos ya no cuentan como extracomunitarios;
+  - plazas europeas: Rusia ya no recibe un club de Copa de Europa de más, y ningún club ruso puede salir repetido
+    entre la Copa de Europa, la Intertoto y la UEFA.
+- **CSV por país:** buscador de país o equipo (escribiendo un equipo, va a su país y lo deja elegido) y desplegable de
+  equipos en el que se puede escribir. (Altza en el foro.)
+
+### 🐛 Arreglos
+
+- **PCF 2001, «Acabar el 15 de junio»:** con esta opción la partida se cerraba hacia la jornada 33 con «La
+  aplicación no puede continuar». La Copa de la Liga empezaba el 8 de mayo, una semana antes que la de fábrica, y
+  ahora empieza el 15 de mayo como ella. Ninguna fecha se puede poner antes del 15/05. Si tu mod tenía el calendario
+  viejo, Houdini lo marca y lo rehace al guardar el ejecutable.
+- **CSV por país:** la nota de ayuda ya no enseña las etiquetas `<b>` en crudo. (Altza en el foro.)
+- **PCF 7, Euromanager con la 1ª RFEF:** la pantalla de elegir equipo ya no se descoloca.
+
+### ⚠️ Limitaciones conocidas de Rusia (prueba)
+
+- **El número de plazas europeas rusas no es exacto.** Además de las que gana por su liga, Rusia conserva las
+  plazas fijas que el juego le reserva como país sin liga, así que puede tener alguna de más (en las pruebas, 5 o 6
+  clubes en vez de 4), sobre todo en la UEFA.
+  Lo que sí está arreglado es que ningún club ruso salga repetido.
+- **La plaza de «campeón de Copa» de la liga rusa la decide la Copa de Portugal.** Rusia no tiene copa propia y esa
+  parte del juego es una copia de la de Portugal: si el campeón portugués ya está clasificado, la plaza pasa al
+  siguiente ruso de la tabla.
+- **Bandera y gráficos de la liga rusa, los de Portugal**, como en la versión anterior.
+
 ## 1.26.1224.0955 · 24 de diciembre de 2026
 
 ### ✨ Novedades
